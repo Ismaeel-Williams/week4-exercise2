@@ -5,7 +5,7 @@ function sum(n){
     } 
 
     let sum = 0
-    for(i=0; i<=n; i++){
+    for(let i=0; i<=n; i++){
         sum += i
     }
     return sum
@@ -26,13 +26,10 @@ console.log(factorial(5))
 
 // TODO: Create a function called funkyMath . If this function is called with 2 arguments the function will subtract the first from the second. If the function is called with 3 arguments it will add all 3 numbers together. If the function is called with 4 arguments it will add together argument 1 and 2 , 3 and 4 separately. Then divide them accordingly, eg funkyMath(8,2,3,5)-> 8+2 divided by 3+5-> 10/8 //output 1,25
   console.log(answer);
-}
 
-
-// 3. Do different calculations depending on the number of arguments
 function funkyMath(...numbers) {
   if (numbers.length === 2) {
-    // Subtract the first argument from the second
+    
     return numbers[1] - numbers[0];
   }
 
@@ -53,13 +50,13 @@ let evenNumbers = [];
 
 for (let i = 0; i < numArray.length; i++) {
   if (numbers[i] % 2 !== 0) {
-    oddNumbers.push(numbers[i]);
+    oddNumbers.push(numArray[i]);
   } else {
-    evenNumbers.push(numbers[i]);
+    evenNumbers.push(numArray[i]);
   }
 }
 
-numbers = evenNumbers;
+numArray = evenNumbers;
 oddNumbers.sort((a, b) => a - b);
 
 // console.log("Remaining numbers:", numbers); // [2, 6, 44]
